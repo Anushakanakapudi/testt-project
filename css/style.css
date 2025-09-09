@@ -1,0 +1,152 @@
+.main-container
+{
+    text-align: justify;
+    background-color: black;
+    display: flex;
+}
+.box
+{
+    width: 150px;
+    height: 150px;
+    font-size: 8em;
+    border-radius: 17px;
+}
+.newboxs
+{
+    border: 2px solid red;
+    display: flex;
+}
+.newbox{
+     width: 180px;
+     height: 180px;
+     font-size: 8em;
+     border-radius: 16px;
+     background-color: antiquewhite;
+     transition: width 2s;
+}
+
+#box1{
+     background-color:blue;
+}
+#box2{
+    background-color:brown;
+    transition: width 3s;
+}
+#box3{
+    background-color:blueviolet;
+    transition: width 2s;
+}
+#box4{
+    background-color:pink;
+    transition: width 2s;
+}
+#box4:hover
+{
+    background-color: red;
+    width: 500px;
+    height: 150px;
+}
+#box3:hover
+{
+     background-color: greenyellow;
+     width: 450px;
+     height: 150px;
+}
+#box2:hover
+{
+    background-color: coral;
+    width: 250px;
+    height: 150px;
+}
+#box2:hover
+{
+    background-color:aquamarine;
+    width: 250px;
+    height: 150px;
+}
+#b1
+{
+    background-color:coral;
+    transition-timing-function: linear;
+}
+#b1:hover{
+   background-color: red;
+   width: 300px;
+}
+#b2
+{
+    background-color:blue;
+    transition-timing-function: initial;
+}
+#b2:hover{
+    background-color:darkmagenta;
+    width: 200px;
+}
+#b3
+{
+    background-color:crimson;
+    transition-timing-function: inherit;
+}
+#b3:hover{
+    background-color:fuchsia;
+    width: 150px;
+}
+#b4
+{
+    background-color:indigo;
+    transition-timing-function: linear;
+}
+#b4:hover{
+    background-color:orangered;
+    width: 250px;
+}
+#b5
+{
+    background-color:blue;
+    transition-timing-function: linear;
+}
+#b5:hover{
+    background-color:pink;
+    width: 300px;
+}
+.newrotate{
+    width: 100px;
+     height: 100px;
+     font-size: 8em;
+     border-radius: 16px;
+     background-color: brown;
+     transition: width 2s,height 2s,transform 2s;
+}
+#newrotate:hover
+{
+    width: 400px;
+    height: 400px;
+    background-color:blueviolet;
+    transform:rotate(180deg);
+}
+.scrolltext
+{
+    font-family:  Verdana;
+    font-style: oblique;
+    font-size: 30px;
+    width: 100%;
+    color: blueviolet;
+    overflow: hidden;
+    box-sizing: border-box;
+    border: 2px solid red;
+    white-space: nowrap;
+}
+.scrolltext span
+{
+    display: inline-block;
+    padding-left: 100%;
+    animation-name: scroll-right-left;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+@keyframes scroll-right-left{
+    from{transform:translateX(100%);}
+    to{transform:translateX(-100%);}
+}
